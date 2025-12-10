@@ -1,12 +1,11 @@
 # Minha Casa Espírita - Base de Conhecimento
 
-## Informações Gerais
-
+## INFORMAÇÕES GERAIS
 ### * Apresentação do Projeto
 Traz informações gerais sobre o projeto, sua origem, o que motivou a concepção, principais funcionalidades, bem como breves explicações de todo o processo de trabalho para que toda a ideia tomasse forma, com a inception.
 [ApresentacaoProjetoMinhaCasaEspirita.pptx](https://github.com/user-attachments/files/24086180/ApresentacaoProjetoMinhaCasaEspirita.pptx)
 
-## Arquivos da Inception
+## INCEPTION
 
 ### * Resultado da Pesquisa
 Uma pesquisa com casas espíritas sobre os problemas e necessidades digitais. Foi uma das bases para o discovery
@@ -35,7 +34,7 @@ As diversas personas encontradas foram agrupadas por tipo, para facilitar sua id
 [ValuePropositionCanvas.xlsx](https://github.com/user-attachments/files/24086343/ValuePropositionCanvas.xlsx)
 
 
-## Funcionalidades
+## FUNCIONALIDADES
 
 ### * ConceptBacklog
 Blocos conceituais das funcionalidades. São os Épicos
