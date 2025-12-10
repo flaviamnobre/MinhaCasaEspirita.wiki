@@ -43,6 +43,7 @@ Blocos conceituais das funcionalidades. São os Épicos
 
 ### * Descritivo das Funcionalidades
 É uma lista com todas as funcionalidades descobertas até o momento, ou melhor, até o final do discovery. Elas estão dividas nos épicos já elencados e consta, também, com uma breve descrição de cada uma delas.
+
 [Descritivo das Funcionalidades.pdf](https://github.com/user-attachments/files/24086216/Descritivo.das.Funcionalidades.pdf)
 
 ## M V P
