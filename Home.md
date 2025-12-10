@@ -42,7 +42,7 @@ Blocos conceituais das funcionalidades. São os Épicos
 [ConceptBacklog_MinhaCasaEspirita.pptx](https://github.com/user-attachments/files/24086250/ConceptBacklog_MinhaCasaEspirita.pptx)
 
 ### * Descritivo das Funcionalidades
-É uma lista com todas as funcionalidades descobertas até o momento, ou melhor, até o final do discovery. Elas estão dividas nos épicos já elencados e consta, também, com uma breve descrição de cada uma delas
+É uma lista com todas as funcionalidades descobertas até o momento, ou melhor, até o final do discovery. Elas estão dividas nos épicos já elencados e consta, também, com uma breve descrição de cada uma delas.
 [Descritivo das Funcionalidades.pdf](https://github.com/user-attachments/files/24086216/Descritivo.das.Funcionalidades.pdf)
 
 ## M V P
