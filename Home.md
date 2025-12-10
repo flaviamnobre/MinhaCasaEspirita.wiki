@@ -22,7 +22,8 @@ Uma pesquisa com casas espíritas sobre os problemas e necessidades digitais. Fo
 [Quadrante de Personas.xlsx](https://github.com/user-attachments/files/24086274/Quadrante.de.Personas.xlsx)
 
 ### * Tipos de Personas
-<img width="1540" height="1480" alt="Tipos de Personas" src="https://github.com/user-attachments/assets/f247205a-b472-4f54-a31f-5b6f6255d11e" />
+As diversas personas encontradas foram agrupadas por tipo, para facilitar sua identificação e futura estruturação da segurança
+[Tipos de Personas_PDF.pdf](https://github.com/user-attachments/files/24086390/Tipos.de.Personas_PDF.pdf)
 
 ### * Refinando o Produto
 [RefinandoOProduto.xlsx](https://github.com/user-attachments/files/24086310/RefinandoOProduto.xlsx)
